@@ -1,0 +1,20 @@
+parameter,value,authority_class,basis
+observation_time_tolerance,60 s,RS explicit,2.3.1 / 2.3.3
+observation_height_tolerance,30 m,RS explicit,2.3.1 / 2.3.3
+temperature_qc,173.15..323.15 K,RS explicit,2.3.4
+reflectivity_qc_and_geometry,-40 dBZ,RS explicit,2.3.4 / 2.5.4
+target_log_scale,1000 * W_g_m3,RS explicit,Eqs 9-12
+VSE_interior_gradient,central difference,RS explicit,Eq14
+VSE_boundary_gradient,forward/backward differences,RS explicit,"2.5.2, p17"
+VSE_window,7 valid levels,RS explicit,"2.5.2, +/-3"
+PAS_base_pairs,100/10;200/15;300/20;400/25;500/30,RS explicit,Eq21
+PAS_remaining_RF_options,leaf5/sqrt,runtime reconstruction assumption,"Table2 baseline options inherited, not specified for PAS"
+grouped_fold_count,3,runtime reconstruction choice,RS requires grouping but does not state count
+random_seed,42,local reproducibility choice,not asserted to be an RS-specified seed
+ridge_penalty,1,runtime reconstruction choice,RS does not state alpha
+correction_RF,100 trees; no max depth; split2,explicit sklearn-default candidate,"RS states RF algorithm, not exact parameters"
+height_bias,exact reference height mean,RS explicit formulation,Eq2; no 100m bin borrowed
+unseen_bias_height,nearest fitted height,explicit runtime fallback,not specified in RS
+VCR_candidate,RF100/depth6/leaf5; centred mean3,unverified optional candidate,"RS states shallow residual RF and vertical refinement, not kernel/settings"
+boundary_region_width,90 m,RS explicit + recovered source,2.6.4 / Table11
+high_gradient_percentile,75,recovered local diagnostic only,not presented as a published RS table

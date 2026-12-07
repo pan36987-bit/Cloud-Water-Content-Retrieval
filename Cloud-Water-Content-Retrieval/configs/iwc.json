@@ -1,0 +1,26 @@
+{
+  "input": "data/processed/lindenberg/IWC.csv",
+  "target": "IWC",
+  "target_unit": "g_m3",
+  "variant": "paper",
+  "method": "pas",
+  "vse": true,
+  "geometry": true,
+  "seed": 42,
+  "folds": 3,
+  "log_scale": 1000,
+  "quick": false,
+  "split": "profile_random",
+  "max_profiles": 120,
+  "refinement": "rf_candidate",
+  "reconstruction_acknowledged": true,
+  "refinement_settings": {
+    "trees": 100,
+    "depth": 6,
+    "window": 3
+  },
+  "status": "C: reconstructed candidate, not verified published implementation",
+  "output": "results/iwc_paper_candidate",
+  "method_authority": "user-selected 38-page RS article only",
+  "parameter_sources": "provenance/RS_PARAMETER_SOURCES.csv"
+}

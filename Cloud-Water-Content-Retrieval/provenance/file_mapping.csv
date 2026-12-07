@@ -1,0 +1,10 @@
+source_root,source_file,source_lines,destination,category,change,source_sha256
+local_expanded,ggggg.py,216-219,data_processing/local_features.py::clip_ze,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+local_expanded,ggggg.py,455-477,data_processing/local_features.py::build_base_features,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+local_expanded,ggggg.py,479-513,data_processing/local_features.py::build_vs_features,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+local_expanded,ggggg.py,515-531,data_processing/local_features.py::_rolling_stats_1d,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+local_expanded,ggggg.py,533-561,data_processing/local_features.py::build_vw_features,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+local_expanded,ggggg.py,563-585,data_processing/local_features.py::build_profile_rel_features,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+local_expanded,ggggg.py,587-646,data_processing/local_features.py::build_pgf,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+local_expanded,ggggg.py,648-661,data_processing/local_features.py::build_features,B,Recovered original function body; imports and configuration separated,80ee7b49a7df335bf1a172c41475f2e1437171e1e0cdb79bcc3681443705a7d0
+previous_modular_copy,cloudnet_ml/models/vcr.py,all,models/local_vcr.py,A/B,Recovered local Conv1D implementation; relative settings import repaired; original origin ggggg.py,80defeed027070d4c92f3268184cd525d7af236b949cd0a2e9246435f51e64ba

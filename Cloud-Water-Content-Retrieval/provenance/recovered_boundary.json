@@ -1,0 +1,187 @@
+{
+  "source": "local_expanded/train/boundary_transition_region_evaluation.py",
+  "sha256": "90a83d5c85d7ae646ee08306edb920523ac89f8509b0bd11ec0457d027ecfd41",
+  "category": "B with A configuration/comment cleanup",
+  "destination": "analysis/recovered_regions.py",
+  "functions": [
+    {
+      "name": "default_column_config",
+      "source_lines": [
+        49,
+        85
+      ]
+    },
+    {
+      "name": "ensure_output_dir",
+      "source_lines": [
+        113,
+        114
+      ]
+    },
+    {
+      "name": "load_prediction_file",
+      "source_lines": [
+        117,
+        131
+      ]
+    },
+    {
+      "name": "_as_list",
+      "source_lines": [
+        134,
+        141
+      ]
+    },
+    {
+      "name": "_find_first_existing_column",
+      "source_lines": [
+        144,
+        155
+      ]
+    },
+    {
+      "name": "_require_column",
+      "source_lines": [
+        158,
+        165
+      ]
+    },
+    {
+      "name": "standardize_columns",
+      "source_lines": [
+        168,
+        214
+      ]
+    },
+    {
+      "name": "standardize_prediction_file",
+      "source_lines": [
+        217,
+        270
+      ]
+    },
+    {
+      "name": "_prepare_merge_frame",
+      "source_lines": [
+        273,
+        282
+      ]
+    },
+    {
+      "name": "load_and_merge_prediction_pair",
+      "source_lines": [
+        285,
+        315
+      ]
+    },
+    {
+      "name": "regression_metrics",
+      "source_lines": [
+        318,
+        353
+      ]
+    },
+    {
+      "name": "add_cloud_geometry",
+      "source_lines": [
+        360,
+        396
+      ]
+    },
+    {
+      "name": "add_boundary_region",
+      "source_lines": [
+        399,
+        428
+      ]
+    },
+    {
+      "name": "add_ze_vertical_gradient",
+      "source_lines": [
+        435,
+        477
+      ]
+    },
+    {
+      "name": "summarize_gradient_distribution",
+      "source_lines": [
+        480,
+        526
+      ]
+    },
+    {
+      "name": "add_gradient_region",
+      "source_lines": [
+        529,
+        562
+      ]
+    },
+    {
+      "name": "evaluate_by_region",
+      "source_lines": [
+        569,
+        621
+      ]
+    },
+    {
+      "name": "compute_region_summary",
+      "source_lines": [
+        624,
+        662
+      ]
+    },
+    {
+      "name": "format_results_for_paper",
+      "source_lines": [
+        665,
+        679
+      ]
+    },
+    {
+      "name": "format_summary_for_display",
+      "source_lines": [
+        682,
+        690
+      ]
+    },
+    {
+      "name": "format_gradient_diagnostics_for_display",
+      "source_lines": [
+        693,
+        703
+      ]
+    },
+    {
+      "name": "_print_table",
+      "source_lines": [
+        706,
+        713
+      ]
+    },
+    {
+      "name": "save_results_with_excel_sheets",
+      "source_lines": [
+        716,
+        731
+      ]
+    },
+    {
+      "name": "run_single_target_evaluation",
+      "source_lines": [
+        734,
+        796
+      ]
+    },
+    {
+      "name": "run_all_evaluations",
+      "source_lines": [
+        799,
+        928
+      ]
+    }
+  ],
+  "scientific_changes": "none in recovered function algorithms; CLI validates units and input pairs separately",
+  "published_scope": "RS Sections 2.6.4 and 3.4 / Table 11: near-boundary vs interior",
+  "extra_diagnostic_scope": "high-gradient threshold results are local supplemental diagnostics, not a published RS table",
+  "compatibility_change": "np.issubdtype -> pandas.is_numeric_dtype to support pandas3 StringDtype; no changed grouping, threshold or metrics"
+}

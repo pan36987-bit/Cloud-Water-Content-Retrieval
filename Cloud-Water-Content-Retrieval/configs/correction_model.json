@@ -1,0 +1,11 @@
+{
+  "authority": "user-selected Remote Sensing article, Section 2.3.1, Eqs. (1)-(5)",
+  "status": "C: algorithm reconstructed; exact historical model settings unresolved",
+  "rf_parameters": {"n_estimators": 100, "max_depth": null, "min_samples_split": 2},
+  "folds": 3,
+  "seed": 42,
+  "height_bias": "mean difference at each exact observed reference height; no height binning",
+  "unseen_height_policy": "nearest fitted reference height",
+  "parameter_provenance": "RF algorithm and grouped evaluation from RS; tree count/depth/split use explicitly declared sklearn defaults; folds/seed/fallback are runtime choices, not asserted paper values",
+  "unspecified_settings_acknowledged": true
+}

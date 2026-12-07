@@ -1,0 +1,86 @@
+[
+  {
+    "source_file": "cloudnet_iwc_reader.py",
+    "line": 9,
+    "notice": "License: CC BY 4.0",
+    "original_notice_sha256": "ed6c9d51d57b7896b1da74d3922231451a6aa0e2e7dd8b01ef8aefcf1519d745",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "cloudnet_iwc_reader.py",
+    "line": 11,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "cloudnet_lwc_reader.py",
+    "line": 9,
+    "notice": "License: CC BY 4.0",
+    "original_notice_sha256": "ed6c9d51d57b7896b1da74d3922231451a6aa0e2e7dd8b01ef8aefcf1519d745",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "cloudnet_lwc_reader.py",
+    "line": 11,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "cloudnet_radar_reader_simple.py",
+    "line": 11,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "test_plotting_feature.py",
+    "line": 6,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "analysis/cloudnet_radar_reader_simple.py",
+    "line": 11,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "core/cloudnet_iwc_reader.py",
+    "line": 9,
+    "notice": "License: CC BY 4.0",
+    "original_notice_sha256": "ed6c9d51d57b7896b1da74d3922231451a6aa0e2e7dd8b01ef8aefcf1519d745",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "core/cloudnet_iwc_reader.py",
+    "line": 11,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "core/cloudnet_lwc_reader.py",
+    "line": 9,
+    "notice": "License: CC BY 4.0",
+    "original_notice_sha256": "ed6c9d51d57b7896b1da74d3922231451a6aa0e2e7dd8b01ef8aefcf1519d745",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "core/cloudnet_lwc_reader.py",
+    "line": 11,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  },
+  {
+    "source_file": "tests/test_plotting_feature.py",
+    "line": 6,
+    "notice": "Author: AI Assistant",
+    "original_notice_sha256": "9fa1a94737a5d5b6ba2273064965216e2e43859eba6ced3d547bce8341c492a9",
+    "translation_note": "English label translation; attribution and licence text retained."
+  }
+]
